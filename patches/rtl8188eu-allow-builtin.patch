@@ -1,0 +1,9 @@
+--- a/drivers/staging/rtl8188eu/Kconfig
++++ b/drivers/staging/rtl8188eu/Kconfig
+@@ -1,6 +1,5 @@
+ config R8188EU
+ 	tristate "Realtek RTL8188EU Wireless LAN NIC driver"
+-	depends on m
+ 	depends on WLAN && USB && CFG80211
+ 	select WIRELESS_EXT
+ 	select WEXT_PRIV
